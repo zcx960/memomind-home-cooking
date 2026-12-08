@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f2">
+  <title>家常菜谱</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="catalog">
+      <header class="masthead">
+        <h1>家常菜谱</h1>
+        <p id="totals"></p>
+      </header>
+      <label class="search">
+        <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input id="search" type="search" aria-label="搜菜名或食材" placeholder="搜菜名或食材，例如 番茄、鸡翅" autocomplete="off">
+      </label>
+      <div id="categories" class="categories" role="group" aria-label="菜谱分类"></div>
+      <p id="result-count" class="result-count" role="status"></p>
+      <ul id="recipes" class="recipe-list"></ul>
+      <button id="more" type="button" class="more" aria-controls="recipes" hidden>加载更多</button>
+      <footer class="credits">每种做法均可查看原文与出处</footer>
+    </section>
+    <section id="detail" hidden>
+      <button id="back" type="button" class="back">‹ 返回菜谱</button>
+      <header class="detail-header">
+        <span id="dish-category" class="category"></span>
+        <h1 id="dish-name" tabindex="-1"></h1>
+      </header>
+      <label class="version-field" id="version-field" hidden>做法版本 <select id="versions"></select></label>
+      <p id="variant-summary" class="variant-summary"></p>
+      <section class="ingredients">
+        <header><h2>食材和用量</h2><span id="prep-count"></span></header>
+        <ul id="ingredients"></ul>
+      </section>
+      <section class="instructions">
+        <h2>做法步骤</h2>
+        <ol id="steps"></ol>
+      </section>
+      <div class="credits">
+        <p>菜谱原文 <a id="source" target="_blank" rel="noopener"></a></p>
+        <p id="source-author"></p>
+        <p class="source-links">
+          <a id="source-history" target="_blank" rel="noopener" hidden>作者与修订历史</a>
+          <a id="source-license" target="_blank" rel="noopener" hidden></a>
+          <a id="source-collection" target="_blank" rel="noopener" hidden>整理来源</a>
+        </p>
+        <p id="source-changes"></p>
+      </div>
+      <div class="dock">
+        <label class="nod"><input id="nod" type="checkbox">在眼镜上点头翻页</label>
+        <button type="button" id="send" class="send">开始做菜</button>
+        <p id="status" role="status">同步后，镜腿单击下一步、双击上一步、长按控制计时。</p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="plugin.js"></script>
+</body>
+</html>

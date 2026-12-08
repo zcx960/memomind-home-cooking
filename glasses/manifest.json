@@ -1,0 +1,7 @@
+{
+  "id": "com.zo.memomind.home-cooking",
+  "name": "家常菜谱 · 做饭模式",
+  "version": 1,
+  "abi_version": 256,
+  "provides": { "protocols": [{ "id": "gm.home-cooking", "version": "1.0" }] }
+}
